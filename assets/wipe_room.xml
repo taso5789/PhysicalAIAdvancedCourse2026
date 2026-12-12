@@ -1,0 +1,168 @@
+<mujoco model="wipe_room">
+  <!-- 応用編2：ホワイトボードを拭き取るモバイルマニピュレータ。
+       部屋（6 m 四方）の壁に、赤・緑・青の枠が付いたホワイトボードを1枚ずつ置く。
+       落書き（インク）は src/wipe_sim.py が読み込み時に追加する。
+       アームの寸法は src/kinematics.py と同じ値にしてある（tests/test_kinematics.py で照合）。 -->
+  <compiler angle="radian"/>
+  <!-- 摩擦は楕円錐で扱い、摩擦方向を硬くする（車輪が押されてじわじわ滑るのを防ぐ） -->
+  <option timestep="0.002" cone="elliptic" impratio="10"/>
+  <visual>
+    <global offwidth="1280" offheight="720"/>
+    <headlight ambient="0.45 0.45 0.45" diffuse="0.55 0.55 0.55" specular="0 0 0"/>
+    <quality shadowsize="2048"/>
+    <map znear="0.02"/>
+  </visual>
+  <asset>
+    <!-- 壁の上に見える背景。枠の色（赤・緑・青）と紛れないように、色みのない灰色にする -->
+    <texture type="skybox" builtin="gradient" rgb1="0.78 0.80 0.82" rgb2="0.45 0.47 0.50" width="256" height="1536"/>
+    <texture name="floor_tex" type="2d" builtin="checker" rgb1="0.80 0.82 0.84" rgb2="0.72 0.74 0.77" width="256" height="256"/>
+    <material name="floor_mat" texture="floor_tex" texrepeat="6 6"/>
+    <material name="wall_mat" rgba="0.90 0.89 0.86 1"/>
+    <material name="panel_mat" rgba="0.97 0.97 0.95 1"/>
+    <material name="link_mat" rgba="0.86 0.87 0.90 1"/>
+    <material name="joint_mat" rgba="0.27 0.30 0.36 1"/>
+    <material name="dark_mat" rgba="0.20 0.21 0.25 1"/>
+  </asset>
+  <default>
+    <geom friction="1 0.005 0.0001"/>
+    <default class="visual"><geom contype="0" conaffinity="0"/></default>
+    <default class="board"><geom contype="3" conaffinity="3" friction="0.5 0.005 0.0001"/></default>
+    <default class="arm">
+      <joint damping="0.4" armature="0.10"/>
+      <geom contype="0" conaffinity="0" material="link_mat"/>
+    </default>
+    <default class="wrist"><joint damping="0.15" armature="0.03"/></default>
+  </default>
+
+  <worldbody>
+    <light pos="0 0 5" dir="0 0 -1" diffuse="0.5 0.5 0.5" castshadow="true"/>
+    <geom name="floor" type="plane" size="3.2 3.2 0.1" material="floor_mat"/>
+    <geom name="wall_e" type="box" pos="3 0 1.2" size="0.025 3 1.2" material="wall_mat"/>
+    <geom name="wall_w" type="box" pos="-3 0 1.2" size="0.025 3 1.2" material="wall_mat"/>
+    <geom name="wall_n" type="box" pos="0 3 1.2" size="3 0.025 1.2" material="wall_mat"/>
+    <geom name="wall_s" type="box" pos="0 -3 1.2" size="3 0.025 1.2" material="wall_mat"/>
+
+    <!-- ボード座標系：原点＝板面の中心、x＝ボードに向かって右、y＝上、z＝板面から部屋側への法線 -->
+    <body name="board_red" pos="2.951 0 0.80" xyaxes="0 -1 0 0 0 1">
+      <geom name="board_red_panel" class="board" type="box" size="0.45 0.30 0.012" pos="0 0 -0.012" material="panel_mat"/>
+      <geom name="board_red_top" class="board" type="box" size="0.51 0.03 0.012" pos="0 0.33 -0.012" rgba="1 0.05 0.05 1"/>
+      <geom name="board_red_bottom" class="board" type="box" size="0.51 0.03 0.012" pos="0 -0.33 -0.012" rgba="1 0.05 0.05 1"/>
+      <geom name="board_red_left" class="board" type="box" size="0.03 0.30 0.012" pos="-0.48 0 -0.012" rgba="1 0.05 0.05 1"/>
+      <geom name="board_red_right" class="board" type="box" size="0.03 0.30 0.012" pos="0.48 0 -0.012" rgba="1 0.05 0.05 1"/>
+    </body>
+    <body name="board_green" pos="0 2.951 0.80" xyaxes="1 0 0 0 0 1">
+      <geom name="board_green_panel" class="board" type="box" size="0.45 0.30 0.012" pos="0 0 -0.012" material="panel_mat"/>
+      <geom name="board_green_top" class="board" type="box" size="0.51 0.03 0.012" pos="0 0.33 -0.012" rgba="0.05 0.85 0.05 1"/>
+      <geom name="board_green_bottom" class="board" type="box" size="0.51 0.03 0.012" pos="0 -0.33 -0.012" rgba="0.05 0.85 0.05 1"/>
+      <geom name="board_green_left" class="board" type="box" size="0.03 0.30 0.012" pos="-0.48 0 -0.012" rgba="0.05 0.85 0.05 1"/>
+      <geom name="board_green_right" class="board" type="box" size="0.03 0.30 0.012" pos="0.48 0 -0.012" rgba="0.05 0.85 0.05 1"/>
+    </body>
+    <body name="board_blue" pos="0 -2.951 0.80" xyaxes="-1 0 0 0 0 1">
+      <geom name="board_blue_panel" class="board" type="box" size="0.45 0.30 0.012" pos="0 0 -0.012" material="panel_mat"/>
+      <geom name="board_blue_top" class="board" type="box" size="0.51 0.03 0.012" pos="0 0.33 -0.012" rgba="0.05 0.10 1 1"/>
+      <geom name="board_blue_bottom" class="board" type="box" size="0.51 0.03 0.012" pos="0 -0.33 -0.012" rgba="0.05 0.10 1 1"/>
+      <geom name="board_blue_left" class="board" type="box" size="0.03 0.30 0.012" pos="-0.48 0 -0.012" rgba="0.05 0.10 1 1"/>
+      <geom name="board_blue_right" class="board" type="box" size="0.03 0.30 0.012" pos="0.48 0 -0.012" rgba="0.05 0.10 1 1"/>
+    </body>
+
+    <!-- モバイルマニピュレータ：差動二輪の台車（応用1のロボットを大型化）＋6自由度アーム＋頭部カメラ -->
+    <body name="robot" pos="0 0 0.20">
+      <freejoint name="root"/>
+      <geom name="chassis" type="box" size="0.26 0.20 0.07" mass="16" material="dark_mat"/>
+      <!-- キャスターは摩擦なしの球（床より優先して接触条件を決める）。駆動は左右の車輪だけ -->
+      <geom name="caster_f" type="sphere" pos="0.21 0 -0.15" size="0.05" mass="0.2" condim="1" priority="1" rgba="0.1 0.1 0.1 1"/>
+      <geom name="caster_r" type="sphere" pos="-0.21 0 -0.15" size="0.05" mass="0.2" condim="1" priority="1" rgba="0.1 0.1 0.1 1"/>
+      <body name="left_wheel" pos="0 0.235 -0.08">
+        <joint name="left" type="hinge" axis="0 1 0" damping="0.05"/>
+        <!-- 接地は楕円体（1点で接する）。幅のある円柱だと旋回時に接地線がこじれて、オドメトリが狂う -->
+        <geom type="ellipsoid" size="0.12 0.025 0.12" mass="0.8" friction="1.2 0.005 0.0001" group="3"/>
+        <geom class="visual" type="cylinder" size="0.118 0.025" quat="0.7071068 0.7071068 0 0" mass="0" rgba="0.1 0.1 0.1 1"/>
+      </body>
+      <body name="right_wheel" pos="0 -0.235 -0.08">
+        <joint name="right" type="hinge" axis="0 1 0" damping="0.05"/>
+        <!-- 接地は楕円体（1点で接する）。幅のある円柱だと旋回時に接地線がこじれて、オドメトリが狂う -->
+        <geom type="ellipsoid" size="0.12 0.025 0.12" mass="0.8" friction="1.2 0.005 0.0001" group="3"/>
+        <geom class="visual" type="cylinder" size="0.118 0.025" quat="0.7071068 0.7071068 0 0" mass="0" rgba="0.1 0.1 0.1 1"/>
+      </body>
+      <!-- 胴体（アームの台）とカメラの支柱 -->
+      <geom name="torso" class="visual" type="cylinder" pos="0.10 0 0.245" size="0.06 0.175" mass="3" material="dark_mat"/>
+      <geom name="mast" class="visual" type="cylinder" pos="-0.16 0 0.51" size="0.018 0.44" mass="0.6" material="dark_mat"/>
+      <geom name="head" class="visual" type="box" pos="-0.15 0 0.95" size="0.03 0.05 0.025" mass="0.2" material="dark_mat"/>
+      <!-- 頭部カメラ：前方を向き、18度だけ下向き。色画像と距離画像を使う -->
+      <camera name="head" pos="-0.12 0 0.95" xyaxes="0 -1 0 0.3090 0 0.9511" fovy="70"/>
+
+      <body name="arm_base" pos="0.10 0 0.42">
+        <body name="link1" childclass="arm">
+          <joint name="j1" axis="0 0 1" range="-2.8 2.8"/>
+          <geom type="cylinder" pos="0 0 0.05" size="0.055 0.05" mass="0.8" material="joint_mat"/>
+          <body name="link2" pos="0 0 0.10">
+            <joint name="j2" axis="0 1 0" range="-2.0 2.0"/>
+            <geom type="cylinder" size="0.045 0.05" quat="0.7071068 0.7071068 0 0" mass="0.3" material="joint_mat"/>
+            <geom type="capsule" fromto="0 0 0 0 0 0.34" size="0.037" mass="1.2"/>
+            <body name="link3" pos="0 0 0.34">
+              <joint name="j3" axis="0 1 0" range="-2.7 2.7"/>
+              <geom type="cylinder" size="0.04 0.045" quat="0.7071068 0.7071068 0 0" mass="0.25" material="joint_mat"/>
+              <geom type="capsule" fromto="0 0 0 0 0 0.30" size="0.032" mass="0.9"/>
+              <body name="link4" pos="0 0 0.30" childclass="wrist">
+                <joint name="j4" axis="0 1 0" range="-2.1 2.1"/>
+                <geom class="arm" type="cylinder" size="0.034 0.04" quat="0.7071068 0.7071068 0 0" mass="0.2" material="joint_mat"/>
+                <geom class="arm" type="capsule" fromto="0 0 0 0 0 0.07" size="0.027" mass="0.2"/>
+                <body name="link5" pos="0 0 0.07">
+                  <joint name="j5" axis="1 0 0" range="-1.7 1.7"/>
+                  <geom class="arm" type="sphere" size="0.034" mass="0.2" material="joint_mat"/>
+                  <body name="link6">
+                    <joint name="j6" axis="0 0 1" range="-3.0 3.0"/>
+                    <geom class="arm" type="cylinder" fromto="0 0 0.02 0 0 0.078" size="0.022" mass="0.15"/>
+                    <!-- パッド（イレーザー）。手首との間の力を力覚センサで測る -->
+                    <body name="pad" pos="0 0 0.08">
+                      <site name="ft" pos="0 0 0" size="0.005"/>
+                      <geom name="pad" type="box" size="0.07 0.05 0.01" pos="0 0 0.01" mass="0.08" contype="2" conaffinity="2"
+                            friction="0.5 0.005 0.0001" solref="0.01 1" rgba="0.98 0.85 0.25 1"/>
+                      <site name="tool" pos="0 0 0.02" size="0.005"/>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <!-- パッドとボードの接触。MuJoCo の接触モデルは、滑っている接触に「滑りを止めるだけの摩擦」を出そうとして
+       法線力まで大きくする性質がある（一定の力で押していると、パッドが板面で跳ねる）。
+       摩擦方向の時定数（solreffriction）を長くすると、動摩擦 μN は保ったまま、この過大な法線力がなくなる。 -->
+  <contact>
+    <pair geom1="pad" geom2="board_red_panel" condim="3" friction="0.5 0.5 0.005 0.0001 0.0001" solref="0.01 1" solreffriction="1 1"/>
+    <pair geom1="pad" geom2="board_red_top" condim="3" friction="0.5 0.5 0.005 0.0001 0.0001" solref="0.01 1" solreffriction="1 1"/>
+    <pair geom1="pad" geom2="board_red_bottom" condim="3" friction="0.5 0.5 0.005 0.0001 0.0001" solref="0.01 1" solreffriction="1 1"/>
+    <pair geom1="pad" geom2="board_red_left" condim="3" friction="0.5 0.5 0.005 0.0001 0.0001" solref="0.01 1" solreffriction="1 1"/>
+    <pair geom1="pad" geom2="board_red_right" condim="3" friction="0.5 0.5 0.005 0.0001 0.0001" solref="0.01 1" solreffriction="1 1"/>
+    <pair geom1="pad" geom2="board_green_panel" condim="3" friction="0.5 0.5 0.005 0.0001 0.0001" solref="0.01 1" solreffriction="1 1"/>
+    <pair geom1="pad" geom2="board_green_top" condim="3" friction="0.5 0.5 0.005 0.0001 0.0001" solref="0.01 1" solreffriction="1 1"/>
+    <pair geom1="pad" geom2="board_green_bottom" condim="3" friction="0.5 0.5 0.005 0.0001 0.0001" solref="0.01 1" solreffriction="1 1"/>
+    <pair geom1="pad" geom2="board_green_left" condim="3" friction="0.5 0.5 0.005 0.0001 0.0001" solref="0.01 1" solreffriction="1 1"/>
+    <pair geom1="pad" geom2="board_green_right" condim="3" friction="0.5 0.5 0.005 0.0001 0.0001" solref="0.01 1" solreffriction="1 1"/>
+    <pair geom1="pad" geom2="board_blue_panel" condim="3" friction="0.5 0.5 0.005 0.0001 0.0001" solref="0.01 1" solreffriction="1 1"/>
+    <pair geom1="pad" geom2="board_blue_top" condim="3" friction="0.5 0.5 0.005 0.0001 0.0001" solref="0.01 1" solreffriction="1 1"/>
+    <pair geom1="pad" geom2="board_blue_bottom" condim="3" friction="0.5 0.5 0.005 0.0001 0.0001" solref="0.01 1" solreffriction="1 1"/>
+    <pair geom1="pad" geom2="board_blue_left" condim="3" friction="0.5 0.5 0.005 0.0001 0.0001" solref="0.01 1" solreffriction="1 1"/>
+    <pair geom1="pad" geom2="board_blue_right" condim="3" friction="0.5 0.5 0.005 0.0001 0.0001" solref="0.01 1" solreffriction="1 1"/>
+  </contact>
+
+  <actuator>
+    <velocity name="left_motor" joint="left" kv="8" ctrllimited="true" ctrlrange="-12 12" forcelimited="true" forcerange="-6 6"/>
+    <velocity name="right_motor" joint="right" kv="8" ctrllimited="true" ctrlrange="-12 12" forcelimited="true" forcerange="-6 6"/>
+    <motor name="m1" joint="j1" ctrllimited="true" ctrlrange="-40 40"/>
+    <motor name="m2" joint="j2" ctrllimited="true" ctrlrange="-40 40"/>
+    <motor name="m3" joint="j3" ctrllimited="true" ctrlrange="-25 25"/>
+    <motor name="m4" joint="j4" ctrllimited="true" ctrlrange="-10 10"/>
+    <motor name="m5" joint="j5" ctrllimited="true" ctrlrange="-6 6"/>
+    <motor name="m6" joint="j6" ctrllimited="true" ctrlrange="-6 6"/>
+  </actuator>
+  <sensor>
+    <force name="ft_force" site="ft"/>
+    <torque name="ft_torque" site="ft"/>
+  </sensor>
+</mujoco>

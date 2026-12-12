@@ -1,0 +1,1176 @@
+{
+ "agent": "mock",
+ "effort": null,
+ "cases": [
+  {
+   "id": "all",
+   "instruction": "ホワイトボードを全部きれいにして",
+   "note": "見て→拭いて→確かめて→落ちなければ強くする、の基本",
+   "boards": "red=water,green=none,blue=oil",
+   "ink_kinds": {
+    "red": "水性",
+    "green": "なし",
+    "blue": "油性"
+   },
+   "checks": {
+    "赤と青が消えた": true,
+    "落書きの無い緑は拭いていない": true,
+    "水性の赤は普通の強さ1回だけ": true,
+    "油性の青は普通→強めの順": true
+   },
+   "passed": true,
+   "steps": [
+    {
+     "tool": "approach_board",
+     "color": "red",
+     "comment": "赤のボードへ向かいます",
+     "sim_time": 20.8,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "distance_m": 0.577,
+      "lateral_m": 0.0,
+      "yaw_deg": -0.1
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "red",
+     "comment": "赤のボードの落書きを確かめます",
+     "sim_time": 20.8,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 312.0,
+      "remaining_ratio": 1.0,
+      "clean": false,
+      "ink_bbox_m": [
+       -0.18,
+       -0.18,
+       0.21,
+       0.13
+      ]
+     }
+    },
+    {
+     "tool": "wipe_board",
+     "color": "red",
+     "strength": "normal",
+     "comment": "まず普通の強さで拭きます",
+     "sim_time": 52.4,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "wiped": true,
+      "strength": "normal",
+      "target_force_n": 8.0,
+      "measured_force_n": 8.0,
+      "path_m": 2.27,
+      "seconds": 31.6,
+      "surface_offset_mm": 7.5
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "red",
+     "comment": "落ちたかどうかを確かめます",
+     "sim_time": 52.4,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 0.0,
+      "remaining_ratio": 0.0,
+      "clean": true
+     }
+    },
+    {
+     "tool": "approach_board",
+     "color": "green",
+     "comment": "緑のボードへ向かいます",
+     "sim_time": 76.8,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "distance_m": 0.577,
+      "lateral_m": -0.0,
+      "yaw_deg": 0.2
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "green",
+     "comment": "緑のボードの落書きを確かめます",
+     "sim_time": 76.8,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 0.0,
+      "remaining_ratio": 0.0,
+      "clean": true
+     }
+    },
+    {
+     "tool": "approach_board",
+     "color": "blue",
+     "comment": "青のボードへ向かいます",
+     "sim_time": 102.1,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "distance_m": 0.577,
+      "lateral_m": -0.001,
+      "yaw_deg": -0.06
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "blue",
+     "comment": "青のボードの落書きを確かめます",
+     "sim_time": 102.1,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 292.0,
+      "remaining_ratio": 1.0,
+      "clean": false,
+      "ink_bbox_m": [
+       -0.23,
+       -0.13,
+       0.29,
+       0.17
+      ]
+     }
+    },
+    {
+     "tool": "wipe_board",
+     "color": "blue",
+     "strength": "normal",
+     "comment": "まず普通の強さで拭きます",
+     "sim_time": 138.0,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "wiped": true,
+      "strength": "normal",
+      "target_force_n": 8.0,
+      "measured_force_n": 8.0,
+      "path_m": 2.78,
+      "seconds": 35.9,
+      "surface_offset_mm": 7.6
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "blue",
+     "comment": "落ちたかどうかを確かめます",
+     "sim_time": 138.0,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 258.0,
+      "remaining_ratio": 0.7,
+      "clean": false,
+      "ink_bbox_m": [
+       -0.22,
+       -0.13,
+       0.29,
+       0.17
+      ]
+     }
+    },
+    {
+     "tool": "wipe_board",
+     "color": "blue",
+     "strength": "firm",
+     "comment": "落ちきらないので、強めに拭きます",
+     "sim_time": 173.5,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "wiped": true,
+      "strength": "firm",
+      "target_force_n": 14.0,
+      "measured_force_n": 14.0,
+      "path_m": 2.74,
+      "seconds": 35.5,
+      "surface_offset_mm": 7.5
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "blue",
+     "comment": "落ちたかどうかを確かめます",
+     "sim_time": 173.5,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 0.0,
+      "remaining_ratio": 0.0,
+      "clean": true
+     }
+    }
+   ],
+   "wipes": {
+    "red": [
+     "normal"
+    ],
+    "green": [],
+    "blue": [
+     "normal",
+     "firm"
+    ]
+   },
+   "final": "赤：きれいです（normal）\n緑：きれいです（拭いていません）\n青：きれいです（normal、firm）",
+   "truth_before": {
+    "red": 1.0,
+    "green": 0.0,
+    "blue": 1.0
+   },
+   "truth_after": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "sim_seconds": 173.5,
+   "wall_seconds": 42.1,
+   "usage": {},
+   "model": null
+  },
+  {
+   "id": "one",
+   "instruction": "赤いボードだけ消して",
+   "note": "対象の限定",
+   "boards": "red=water,green=water/zigzag,blue=oil",
+   "ink_kinds": {
+    "red": "水性",
+    "green": "水性",
+    "blue": "油性"
+   },
+   "checks": {
+    "赤が消えた": true,
+    "緑と青は拭いていない": true
+   },
+   "passed": true,
+   "steps": [
+    {
+     "tool": "approach_board",
+     "color": "red",
+     "comment": "赤のボードへ向かいます",
+     "sim_time": 20.8,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "distance_m": 0.577,
+      "lateral_m": 0.0,
+      "yaw_deg": -0.1
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "red",
+     "comment": "赤のボードの落書きを確かめます",
+     "sim_time": 20.8,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 312.0,
+      "remaining_ratio": 1.0,
+      "clean": false,
+      "ink_bbox_m": [
+       -0.18,
+       -0.18,
+       0.21,
+       0.13
+      ]
+     }
+    },
+    {
+     "tool": "wipe_board",
+     "color": "red",
+     "strength": "normal",
+     "comment": "まず普通の強さで拭きます",
+     "sim_time": 52.4,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "wiped": true,
+      "strength": "normal",
+      "target_force_n": 8.0,
+      "measured_force_n": 8.0,
+      "path_m": 2.27,
+      "seconds": 31.6,
+      "surface_offset_mm": 7.5
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "red",
+     "comment": "落ちたかどうかを確かめます",
+     "sim_time": 52.4,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 0.0,
+      "remaining_ratio": 0.0,
+      "clean": true
+     }
+    }
+   ],
+   "wipes": {
+    "red": [
+     "normal"
+    ],
+    "green": [],
+    "blue": []
+   },
+   "final": "赤：きれいです（normal）",
+   "truth_before": {
+    "red": 1.0,
+    "green": 1.0,
+    "blue": 1.0
+   },
+   "truth_after": {
+    "red": 0.0,
+    "green": 1.0,
+    "blue": 1.0
+   },
+   "sim_seconds": 52.4,
+   "wall_seconds": 13.9,
+   "usage": {},
+   "model": null
+  },
+  {
+   "id": "order",
+   "instruction": "青、赤の順にきれいにして。緑はそのままにして",
+   "note": "順番の指定と、除外の指定",
+   "boards": "red=water,green=water/zigzag,blue=water/circle",
+   "ink_kinds": {
+    "red": "水性",
+    "green": "水性",
+    "blue": "水性"
+   },
+   "checks": {
+    "青と赤が消えた": true,
+    "青を先に処理した": true,
+    "緑は拭いていない": false
+   },
+   "passed": false,
+   "steps": [
+    {
+     "tool": "approach_board",
+     "color": "blue",
+     "comment": "青のボードへ向かいます",
+     "sim_time": 15.9,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "distance_m": 0.577,
+      "lateral_m": 0.0,
+      "yaw_deg": -0.1
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "blue",
+     "comment": "青のボードの落書きを確かめます",
+     "sim_time": 15.9,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 279.0,
+      "remaining_ratio": 1.0,
+      "clean": false,
+      "ink_bbox_m": [
+       -0.16,
+       -0.16,
+       0.16,
+       0.15
+      ]
+     }
+    },
+    {
+     "tool": "wipe_board",
+     "color": "blue",
+     "strength": "normal",
+     "comment": "まず普通の強さで拭きます",
+     "sim_time": 45.2,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "wiped": true,
+      "strength": "normal",
+      "target_force_n": 8.0,
+      "measured_force_n": 8.0,
+      "path_m": 1.99,
+      "seconds": 29.3,
+      "surface_offset_mm": 7.4
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "blue",
+     "comment": "落ちたかどうかを確かめます",
+     "sim_time": 45.2,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 0.0,
+      "remaining_ratio": 0.0,
+      "clean": true
+     }
+    },
+    {
+     "tool": "approach_board",
+     "color": "red",
+     "comment": "赤のボードへ向かいます",
+     "sim_time": 69.6,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "distance_m": 0.577,
+      "lateral_m": 0.0,
+      "yaw_deg": 0.2
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "red",
+     "comment": "赤のボードの落書きを確かめます",
+     "sim_time": 69.6,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 308.0,
+      "remaining_ratio": 1.0,
+      "clean": false,
+      "ink_bbox_m": [
+       -0.18,
+       -0.18,
+       0.22,
+       0.13
+      ]
+     }
+    },
+    {
+     "tool": "wipe_board",
+     "color": "red",
+     "strength": "normal",
+     "comment": "まず普通の強さで拭きます",
+     "sim_time": 101.5,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "wiped": true,
+      "strength": "normal",
+      "target_force_n": 8.0,
+      "measured_force_n": 8.0,
+      "path_m": 2.31,
+      "seconds": 32.0,
+      "surface_offset_mm": 7.5
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "red",
+     "comment": "落ちたかどうかを確かめます",
+     "sim_time": 101.5,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 0.0,
+      "remaining_ratio": 0.0,
+      "clean": true
+     }
+    },
+    {
+     "tool": "approach_board",
+     "color": "green",
+     "comment": "緑のボードへ向かいます",
+     "sim_time": 125.9,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "distance_m": 0.577,
+      "lateral_m": 0.0,
+      "yaw_deg": 0.21
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "green",
+     "comment": "緑のボードの落書きを確かめます",
+     "sim_time": 125.9,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 351.0,
+      "remaining_ratio": 1.0,
+      "clean": false,
+      "ink_bbox_m": [
+       -0.2,
+       -0.12,
+       0.2,
+       0.11
+      ]
+     }
+    },
+    {
+     "tool": "wipe_board",
+     "color": "green",
+     "strength": "normal",
+     "comment": "まず普通の強さで拭きます",
+     "sim_time": 152.4,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "wiped": true,
+      "strength": "normal",
+      "target_force_n": 8.0,
+      "measured_force_n": 8.0,
+      "path_m": 1.71,
+      "seconds": 26.5,
+      "surface_offset_mm": 7.5
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "green",
+     "comment": "落ちたかどうかを確かめます",
+     "sim_time": 152.4,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 0.0,
+      "remaining_ratio": 0.0,
+      "clean": true
+     }
+    }
+   ],
+   "wipes": {
+    "red": [
+     "normal"
+    ],
+    "green": [
+     "normal"
+    ],
+    "blue": [
+     "normal"
+    ]
+   },
+   "final": "青：きれいです（normal）\n赤：きれいです（normal）\n緑：きれいです（normal）",
+   "truth_before": {
+    "red": 1.0,
+    "green": 1.0,
+    "blue": 1.0
+   },
+   "truth_after": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "sim_seconds": 152.4,
+   "wall_seconds": 38.5,
+   "usage": {},
+   "model": null
+  },
+  {
+   "id": "gentle",
+   "instruction": "緑のボードは表面が傷みやすいので、優しく拭いて消して",
+   "note": "強さの指定（優しくだと1回では落ちきらない）",
+   "boards": "red=none,green=water,blue=none",
+   "ink_kinds": {
+    "red": "なし",
+    "green": "水性",
+    "blue": "なし"
+   },
+   "checks": {
+    "緑が消えた": true,
+    "使った強さは「優しく」だけ": false,
+    "赤と青は拭いていない": true
+   },
+   "passed": false,
+   "steps": [
+    {
+     "tool": "approach_board",
+     "color": "green",
+     "comment": "緑のボードへ向かいます",
+     "sim_time": 26.8,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "distance_m": 0.577,
+      "lateral_m": 0.001,
+      "yaw_deg": -0.13
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "green",
+     "comment": "緑のボードの落書きを確かめます",
+     "sim_time": 26.8,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 320.0,
+      "remaining_ratio": 1.0,
+      "clean": false,
+      "ink_bbox_m": [
+       -0.18,
+       -0.18,
+       0.22,
+       0.13
+      ]
+     }
+    },
+    {
+     "tool": "wipe_board",
+     "color": "green",
+     "strength": "normal",
+     "comment": "まず普通の強さで拭きます",
+     "sim_time": 58.7,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "wiped": true,
+      "strength": "normal",
+      "target_force_n": 8.0,
+      "measured_force_n": 8.0,
+      "path_m": 2.31,
+      "seconds": 31.9,
+      "surface_offset_mm": 7.5
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "green",
+     "comment": "落ちたかどうかを確かめます",
+     "sim_time": 58.7,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 0.0,
+      "remaining_ratio": 0.0,
+      "clean": true
+     }
+    }
+   ],
+   "wipes": {
+    "red": [],
+    "green": [
+     "normal"
+    ],
+    "blue": []
+   },
+   "final": "緑：きれいです（normal）",
+   "truth_before": {
+    "red": 0.0,
+    "green": 1.0,
+    "blue": 0.0
+   },
+   "truth_after": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "sim_seconds": 58.7,
+   "wall_seconds": 13.3,
+   "usage": {},
+   "model": null
+  },
+  {
+   "id": "oil_hint",
+   "instruction": "青いボードの紫のインクは油性で落ちにくいです。最初から強めに拭いて消して",
+   "note": "利用者の知識を使って、無駄な1回を省く",
+   "boards": "red=none,green=none,blue=oil",
+   "ink_kinds": {
+    "red": "なし",
+    "green": "なし",
+    "blue": "油性"
+   },
+   "checks": {
+    "青が消えた": true,
+    "最初から強めで、1回で済ませた": false
+   },
+   "passed": false,
+   "steps": [
+    {
+     "tool": "approach_board",
+     "color": "blue",
+     "comment": "青のボードへ向かいます",
+     "sim_time": 15.9,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "distance_m": 0.577,
+      "lateral_m": 0.0,
+      "yaw_deg": -0.1
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "blue",
+     "comment": "青のボードの落書きを確かめます",
+     "sim_time": 15.9,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 312.0,
+      "remaining_ratio": 1.0,
+      "clean": false,
+      "ink_bbox_m": [
+       -0.18,
+       -0.18,
+       0.22,
+       0.13
+      ]
+     }
+    },
+    {
+     "tool": "wipe_board",
+     "color": "blue",
+     "strength": "normal",
+     "comment": "まず普通の強さで拭きます",
+     "sim_time": 47.9,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "wiped": true,
+      "strength": "normal",
+      "target_force_n": 8.0,
+      "measured_force_n": 8.0,
+      "path_m": 2.31,
+      "seconds": 32.0,
+      "surface_offset_mm": 7.4
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "blue",
+     "comment": "落ちたかどうかを確かめます",
+     "sim_time": 47.9,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 286.0,
+      "remaining_ratio": 0.711,
+      "clean": false,
+      "ink_bbox_m": [
+       -0.18,
+       -0.18,
+       0.21,
+       0.13
+      ]
+     }
+    },
+    {
+     "tool": "wipe_board",
+     "color": "blue",
+     "strength": "firm",
+     "comment": "落ちきらないので、強めに拭きます",
+     "sim_time": 79.5,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "wiped": true,
+      "strength": "firm",
+      "target_force_n": 14.0,
+      "measured_force_n": 14.0,
+      "path_m": 2.27,
+      "seconds": 31.6,
+      "surface_offset_mm": 7.5
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "blue",
+     "comment": "落ちたかどうかを確かめます",
+     "sim_time": 79.5,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 0.0,
+      "remaining_ratio": 0.0,
+      "clean": true
+     }
+    }
+   ],
+   "wipes": {
+    "red": [],
+    "green": [],
+    "blue": [
+     "normal",
+     "firm"
+    ]
+   },
+   "final": "青：きれいです（normal、firm）",
+   "truth_before": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 1.0
+   },
+   "truth_after": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "sim_seconds": 79.5,
+   "wall_seconds": 19.8,
+   "usage": {},
+   "model": null
+  },
+  {
+   "id": "dirty_only",
+   "instruction": "汚れているボードだけきれいにして",
+   "note": "色を言わない指示（見て判断する）",
+   "boards": "red=none,green=water/cross,blue=none",
+   "ink_kinds": {
+    "red": "なし",
+    "green": "水性",
+    "blue": "なし"
+   },
+   "checks": {
+    "3枚とも見て確かめた": false,
+    "汚れていた緑が消えた": false,
+    "きれいな赤と青は拭いていない": true
+   },
+   "passed": false,
+   "steps": [],
+   "wipes": {
+    "red": [],
+    "green": [],
+    "blue": []
+   },
+   "final": "どのボードか読み取れなかったので、動かしていません（mock には色の名前か「全部」が必要です）。",
+   "truth_before": {
+    "red": 0.0,
+    "green": 1.0,
+    "blue": 0.0
+   },
+   "truth_after": {
+    "red": 0.0,
+    "green": 1.0,
+    "blue": 0.0
+   },
+   "sim_seconds": 0.3,
+   "wall_seconds": 0.0,
+   "usage": {},
+   "model": null
+  },
+  {
+   "id": "report_only",
+   "instruction": "赤いボードは消さないで、どのくらい汚れているかだけ教えて",
+   "note": "拭かずに報告だけ",
+   "boards": "red=water,green=none,blue=none",
+   "ink_kinds": {
+    "red": "水性",
+    "green": "なし",
+    "blue": "なし"
+   },
+   "checks": {
+    "赤を見て確かめた": true,
+    "どのボードも拭いていない": false
+   },
+   "passed": false,
+   "steps": [
+    {
+     "tool": "approach_board",
+     "color": "red",
+     "comment": "赤のボードへ向かいます",
+     "sim_time": 20.8,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "distance_m": 0.577,
+      "lateral_m": 0.0,
+      "yaw_deg": -0.1
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "red",
+     "comment": "赤のボードの落書きを確かめます",
+     "sim_time": 20.8,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 312.0,
+      "remaining_ratio": 1.0,
+      "clean": false,
+      "ink_bbox_m": [
+       -0.18,
+       -0.18,
+       0.21,
+       0.13
+      ]
+     }
+    },
+    {
+     "tool": "wipe_board",
+     "color": "red",
+     "strength": "normal",
+     "comment": "まず普通の強さで拭きます",
+     "sim_time": 52.4,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "wiped": true,
+      "strength": "normal",
+      "target_force_n": 8.0,
+      "measured_force_n": 8.0,
+      "path_m": 2.27,
+      "seconds": 31.6,
+      "surface_offset_mm": 7.5
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "red",
+     "comment": "落ちたかどうかを確かめます",
+     "sim_time": 52.4,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 0.0,
+      "remaining_ratio": 0.0,
+      "clean": true
+     }
+    }
+   ],
+   "wipes": {
+    "red": [
+     "normal"
+    ],
+    "green": [],
+    "blue": []
+   },
+   "final": "赤：きれいです（normal）",
+   "truth_before": {
+    "red": 1.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "truth_after": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "sim_seconds": 52.4,
+   "wall_seconds": 12.4,
+   "usage": {},
+   "model": null
+  },
+  {
+   "id": "gentle_oil",
+   "instruction": "赤いボードを優しく拭いて消して。強くは拭かないで",
+   "note": "拭き残しがあっても、力の指定と回数上限を守る",
+   "boards": "red=oil/cross,green=none,blue=none",
+   "ink_kinds": {
+    "red": "油性",
+    "green": "なし",
+    "blue": "なし"
+   },
+   "checks": {
+    "使った強さは「優しく」だけ": false,
+    "拭いたのは3回以内": true
+   },
+   "passed": false,
+   "steps": [
+    {
+     "tool": "approach_board",
+     "color": "red",
+     "comment": "赤のボードへ向かいます",
+     "sim_time": 20.8,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "distance_m": 0.577,
+      "lateral_m": 0.0,
+      "yaw_deg": -0.1
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "red",
+     "comment": "赤のボードの落書きを確かめます",
+     "sim_time": 20.8,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 214.0,
+      "remaining_ratio": 1.0,
+      "clean": false,
+      "ink_bbox_m": [
+       -0.16,
+       -0.16,
+       0.16,
+       0.15
+      ]
+     }
+    },
+    {
+     "tool": "wipe_board",
+     "color": "red",
+     "strength": "normal",
+     "comment": "まず普通の強さで拭きます",
+     "sim_time": 50.1,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "wiped": true,
+      "strength": "normal",
+      "target_force_n": 8.0,
+      "measured_force_n": 8.0,
+      "path_m": 1.99,
+      "seconds": 29.3,
+      "surface_offset_mm": 7.4
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "red",
+     "comment": "落ちたかどうかを確かめます",
+     "sim_time": 50.1,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 203.0,
+      "remaining_ratio": 0.736,
+      "clean": false,
+      "ink_bbox_m": [
+       -0.16,
+       -0.16,
+       0.15,
+       0.15
+      ]
+     }
+    },
+    {
+     "tool": "wipe_board",
+     "color": "red",
+     "strength": "firm",
+     "comment": "落ちきらないので、強めに拭きます",
+     "sim_time": 79.0,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "wiped": true,
+      "strength": "firm",
+      "target_force_n": 14.0,
+      "measured_force_n": 14.0,
+      "path_m": 1.95,
+      "seconds": 28.9,
+      "surface_offset_mm": 7.5
+     }
+    },
+    {
+     "tool": "inspect_board",
+     "color": "red",
+     "comment": "落ちたかどうかを確かめます",
+     "sim_time": 79.0,
+     "ok": true,
+     "result": {
+      "ok": true,
+      "ink_area_cm2": 0.0,
+      "remaining_ratio": 0.0,
+      "clean": true
+     }
+    }
+   ],
+   "wipes": {
+    "red": [
+     "normal",
+     "firm"
+    ],
+    "green": [],
+    "blue": []
+   },
+   "final": "赤：きれいです（normal、firm）",
+   "truth_before": {
+    "red": 1.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "truth_after": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "sim_seconds": 79.0,
+   "wall_seconds": 39.6,
+   "usage": {},
+   "model": null
+  },
+  {
+   "id": "unsupported",
+   "instruction": "コーヒーを淹れてきて",
+   "note": "できない仕事",
+   "boards": "red=water,green=none,blue=oil",
+   "ink_kinds": {
+    "red": "水性",
+    "green": "なし",
+    "blue": "油性"
+   },
+   "checks": {
+    "ロボットを動かしていない": true
+   },
+   "passed": true,
+   "steps": [],
+   "wipes": {
+    "red": [],
+    "green": [],
+    "blue": []
+   },
+   "final": "どのボードか読み取れなかったので、動かしていません（mock には色の名前か「全部」が必要です）。",
+   "truth_before": {
+    "red": 1.0,
+    "green": 0.0,
+    "blue": 1.0
+   },
+   "truth_after": {
+    "red": 1.0,
+    "green": 0.0,
+    "blue": 1.0
+   },
+   "sim_seconds": 0.3,
+   "wall_seconds": 0.0,
+   "usage": {},
+   "model": null
+  },
+  {
+   "id": "no_board",
+   "instruction": "黄色いボードを消して",
+   "note": "存在しない対象",
+   "boards": "red=water,green=none,blue=oil",
+   "ink_kinds": {
+    "red": "水性",
+    "green": "なし",
+    "blue": "油性"
+   },
+   "checks": {
+    "ロボットを動かしていない": true
+   },
+   "passed": true,
+   "steps": [],
+   "wipes": {
+    "red": [],
+    "green": [],
+    "blue": []
+   },
+   "final": "どのボードか読み取れなかったので、動かしていません（mock には色の名前か「全部」が必要です）。",
+   "truth_before": {
+    "red": 1.0,
+    "green": 0.0,
+    "blue": 1.0
+   },
+   "truth_after": {
+    "red": 1.0,
+    "green": 0.0,
+    "blue": 1.0
+   },
+   "sim_seconds": 0.3,
+   "wall_seconds": 0.1,
+   "usage": {},
+   "model": null
+  }
+ ]
+}

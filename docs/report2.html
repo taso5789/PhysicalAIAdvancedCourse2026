@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAI応用2最終課題_taso5789</title>
+<style>
+  @page { size: A4; margin: 14mm 16mm; }
+  :root { --ink: #152935; --muted: #405967; --accent: #006a68; --line: #d0dddf; --tint: #eef6f5; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); font: 10.5pt/1.6 "Yu Gothic", Meiryo, "Noto Sans CJK JP", sans-serif; }
+  .page { display: flex; flex-direction: column; }
+  header { padding-bottom: 3mm; border-bottom: 2px solid var(--accent); margin-bottom: 4mm; }
+  .label { margin: 0 0 2mm; color: var(--accent); font-size: 9pt; font-weight: bold; }
+  h1 { margin: 0; font-size: 23pt; line-height: 1.3; letter-spacing: 0.01em; }
+  h2 { margin: 0; font-size: 20pt; line-height: 1.35; }
+  h3 { margin: 4mm 0 1.5mm; font-size: 12pt; line-height: 1.4; color: var(--accent); break-after: avoid; }
+  p { margin: 0 0 2.4mm; }
+  a { color: var(--accent); text-decoration: underline; text-underline-offset: 0.15em; }
+  .meta { margin: 2.5mm 0 0; color: var(--muted); font-size: 9pt; }
+  .flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5mm; margin: 2.5mm 0 3mm; }
+  .flow div { padding: 2.2mm 2.6mm; border-top: 2px solid var(--accent); background: var(--tint); font-size: 9pt; }
+  .flow strong { display: block; margin-bottom: 0.5mm; font-size: 10pt; }
+  figure { margin: 2.5mm 0 2mm; break-inside: avoid; }
+  figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+  .hero img { width: 155mm; border: 1px solid var(--line); }
+  .control img { width: 129mm; }
+  .strength img { width: 136mm; }
+  figcaption { margin-top: 1.5mm; color: var(--muted); font-size: 9pt; }
+  table { width: 100%; border-collapse: collapse; margin: 2mm 0 1.5mm; font-size: 9.5pt; break-inside: avoid; }
+  th, td { padding: 1.5mm 2mm; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+  thead th { background: var(--tint); color: var(--ink); }
+  tbody th { width: 24%; }
+  .formula { padding: 1.6mm 2.6mm; background: var(--tint); font-size: 9.5pt; }
+  .small { color: var(--muted); font-size: 9pt; }
+  .page-footer { display: flex; justify-content: space-between; margin-top: auto; padding-top: 3mm; color: var(--muted); font-size: 8pt; }
+  .page-footer span { border-top: 1px solid var(--line); padding-top: 1.6mm; }
+  .page-footer span:first-child { flex: 1; }
+  @media screen {
+    body { background: #edf1f2; }
+    .page { max-width: 210mm; margin: 7mm auto; padding: clamp(4mm, 3vw, 16mm); background: white; }
+  }
+  @media print {
+    body { line-height: 1.48; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    .page { min-height: 263mm; break-after: page; }
+    .page:last-child { break-after: auto; }
+    .hero img { width: 143mm; }
+    .strength img { width: 122mm; }
+    .page-footer { padding-top: 2mm; }
+    th, td { padding-block: 1.1mm; }
+  }
+  @media screen and (max-width: 550px) {
+    .flow { grid-template-columns: 1fr; }
+    h1 { font-size: 18pt; }
+  }
+</style>
+</head>
+<body>
+
+<main>
+<section class="page" aria-labelledby="overview">
+  <header>
+    <p class="label">Physical AI 応用2講座 最終課題</p>
+    <h1 id="overview">日本語の指示でホワイトボードを拭く<br>移動マニピュレータ</h1>
+    <p class="meta">omnicampus アカウント taso5789<br>
+      <a href="https://github.com/taso5789/PhysicalAIAdvancedCourse2026">github.com/taso5789/PhysicalAIAdvancedCourse2026</a></p>
+  </header>
+  <p>会議室や教室で「ホワイトボードを全部きれいにして」と頼めるロボットを想定した。MuJoCo 上の移動台車に 6 軸アーム、イレーザーパッド、頭部 RGB-D カメラ、手首の力覚センサを搭載し、赤・緑・青の枠で識別できる 3 枚のボードを拭く。</p>
+  <figure class="hero">
+    <img src="images/wipe_demo.png" alt="6 軸アームが緑の枠のボードにパッドを押し当て、手首センサが 14.0 N の押し付け力を示す場面">
+    <figcaption>図1　緑のボードを拭いている途中の画面。右側にカメラ画像、インクの残り、手首センサで測った押し付け力を表示する。</figcaption>
+  </figure>
+  <h3>確認結果に合わせて次の操作を選ぶ</h3>
+  <div class="flow">
+    <div><strong>移動する</strong>枠の色で探索し、車輪オドメトリとカメラを使って板の正面約 0.58 m に位置決めする。</div>
+    <div><strong>見る</strong>距離画像の点群から板面を推定し、汚れの位置と量を 1 cm 格子に集計する。</div>
+    <div><strong>拭いて確かめる</strong>汚れの範囲を往復して拭き、画像を撮り直して残量を確認する。</div>
+  </div>
+  <p>日本語の指示を 1〜3 文字の n-gram に分ける。教師あり分類器は、ラベル付き用例との TF-IDF ベクトルのコサイン類似度から、作業の種類（拭く・状態確認・対応範囲外）と力の指定（4・8・14 N）を推論する。</p>
+  <p>ボードの色と対象範囲はルールで読み取り、作業の進行は状態機械で制御する。拭いた後にカメラで残量を確認し、読み取れた力の条件に沿って拭き直す。応用1のカメラによる目標探索に、作業中の観測を使う再試行と接触制御を加えた。</p>
+  <p>動画では、緑のボードの油性インクを「最初から強めに」と頼むと、分類器が 14 N を選び、1 回の拭き取りで消えた。</p>
+  <footer class="page-footer"><span>Physical AI 応用2最終課題</span><span>1 / 3</span></footer>
+</section>
+
+<section class="page" aria-labelledby="control">
+  <header>
+    <p class="label">実装と比較実験</p>
+    <h2 id="control">板面に沿って動かし、押す力を保つ</h2>
+  </header>
+  <p>講義で扱った指数積の順運動学、ヤコビアン、ニュートン法の逆運動学、再帰ニュートン・オイラー法による逆動力学を実装した。アームの出し入れには計算トルク法を使い、拭き取り前に経由点への到達可能性を確認する。MuJoCo との照合や明示された禁止条件の確認を含め、テストは 78 件すべて成功した。</p>
+  <p>パッドを板面に近づけ、手首の力覚で接触を検出する。板に沿う方向はインピーダンス制御で往復軌道を追い、板に垂直な方向は PI 制御で押し付け力を調整する。手先の目標力とモーメントをヤコビアンの転置で関節トルクへ変換し、重力・速度依存項を補償する。</p>
+  <figure class="control">
+    <img src="images/fig_control.png" alt="板面位置の推定誤差に対する押し付け力と消去率を、力制御と2種類の位置制御で比較したグラフ">
+    <figcaption>図2　距離画像の倍率誤差を −2% から +2% に変え、水性インクを各条件で 1 回拭いた。図中の縦棒は拭き取り中の標準偏差。</figcaption>
+  </figure>
+  <p>板面の位置推定が約 ±14 mm ずれても、力制御は全条件で平均 8.0 N（標準偏差 約 0.5 N）を維持した。位置目標を使う 2 条件では、平均が約 0〜39 N に広がり、板に届かない条件や台車が押される条件で拭き残しが生じた。</p>
+  <h3>接触の安定性を時系列で評価</h3>
+  <p>MuJoCo 既定の接触設定では、力が平均 8 N でもパッドが跳ね、拭き取り中の接触率は 40% だった。摩擦方向の時定数を調整すると接触率は 99.9% となり、力の標準偏差は 11.5 N から 0.5 N、インクの残量は 28% から 0% に改善した。</p>
+  <footer class="page-footer"><span>Physical AI 応用2最終課題</span><span>2 / 3</span></footer>
+</section>
+
+<section class="page" aria-labelledby="results">
+  <header>
+    <p class="label">評価と考察</p>
+    <h2 id="results">拭き取りの効果と力の上限</h2>
+  </header>
+  <p>板面のインクを 1 cm セルで表し、パッドが触れて滑ったときにセルの濃さを下げる。水性と油性で、拭き取りに必要な圧力のしきい値と減り方の係数を変えた。</p>
+  <p class="formula">濃さの減少量 ＝ 係数 × max（押し付け圧力 − しきい値, 0）× 滑り距離</p>
+  <figure class="strength">
+    <img src="images/fig_strength.png" alt="水性と油性のインクが、押す力と拭く回数によってどの程度残るかを比較したグラフ">
+    <figcaption>図3　水性は 8 N で 1 回、油性は 14 N で 1 回で消えた。油性を 8 N で拭くと、3 回後も約 27% 残った。</figcaption>
+  </figure>
+  <table aria-label="シミュレーションの評価結果">
+    <thead><tr><th scope="col">評価</th><th scope="col">結果</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">作業の通し試験</th><td>インクの種類・形・位置、出発位置、距離画像の倍率誤差（±1.5%）を変更。定型手順で 20 回中 20 回、全 3 枚の真の残量が 2% 未満。</td></tr>
+      <tr><th scope="row">接触による位置推定</th><td>接触時のパッド位置から得た板面の奥行きは、真値との差が平均 0.23 mm、最大 0.42 mm（55 回の接触）。</td></tr>
+      <tr><th scope="row">台車の安定性</th><td>目標 20 N で台車は 1.7 mm 移動。26 N で約 10 mm、32 N で約 208 mm 移動して接触を維持できなかった。通常の拭き取りは最大 14 N とした。</td></tr>
+      <tr><th scope="row">3 枚の清掃（動画）</th><td>「全部きれいにして」で、水性の赤は 8 N で 1 回、無記入の緑は確認のみ。油性の青は 8 N の後にカメラで約 74% の残りを確認し、14 N で拭き直した。3 枚とも真の残量は 0%。</td></tr>
+      <tr><th scope="row">指示への適合</th><td>学習用例と別に用意したホワイトボード作業の 10 シナリオで、分類器は 10 件、定型手順は 4 件が判定条件を満たした。油性に 4 N を指定したときは、3 回拭いても真の残量は約 100% で、ロボットは拭き残しを報告した。このケースは力の指定と回数上限で判定した。</td></tr>
+    </tbody>
+  </table>
+  <p class="small">接触力や残量の真値は評価用。作業時はセンサの観測値を使う。</p>
+  <h3>適用範囲</h3>
+  <p>一度の指示で扱う作業は拭き取りか状態確認のいずれか。除外対象を判別できないときは作業を保留する。評価には簡略化したインクモデルを用いた。実機への応用には、摩擦、力覚、誤接触の検出、障害物回避の検証が必要である。</p>
+  <p class="small">評価記録 <a href="https://github.com/taso5789/PhysicalAIAdvancedCourse2026/tree/main/docs/results">docs/results/</a>　関連講義「空間の記述と変換」「運動学」「動力学」</p>
+  <footer class="page-footer"><span>Physical AI 応用2最終課題</span><span>3 / 3</span></footer>
+</section>
+</main>
+
+</body>
+</html>

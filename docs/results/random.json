@@ -1,0 +1,2237 @@
+{
+ "trials": [
+  {
+   "trial": 0,
+   "start": [
+    0.6107444418118435,
+    -0.5032546735877224,
+    -1.9486833515399191
+   ],
+   "depth_scale": 1.014519867456765,
+   "layout": {
+    "red": {
+     "ink": "water",
+     "shape": "zigzag",
+     "cells": 289
+    },
+    "blue": {
+     "ink": "water",
+     "shape": "circle",
+     "cells": 178
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": -17.12733718789494,
+     "lateral_mm": 0.7935390311849763,
+     "yaw_deg": 0.20309601087079487,
+     "offset_mm": 10.212460668481537,
+     "centre_mm": 4.020929999903718,
+     "angle_deg": 0.009804004280807353
+    },
+    {
+     "color": "green",
+     "distance_mm": -16.957279637989096,
+     "lateral_mm": 0.6152136616944918,
+     "yaw_deg": 0.20608905764343335,
+     "offset_mm": 10.221760827549103,
+     "centre_mm": 4.160025736080132,
+     "angle_deg": 0.01677506318036875
+    },
+    {
+     "color": "blue",
+     "distance_mm": -16.56731393050559,
+     "lateral_mm": 0.9118363875353777,
+     "yaw_deg": -0.08795600674708334,
+     "offset_mm": 10.286803291712225,
+     "centre_mm": 4.3714333094136375,
+     "angle_deg": 0.009758359285736727
+    }
+   ],
+   "wipes": [
+    {
+     "color": "red",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.010495569138561063,
+     "force_mean": 7.997489512667241,
+     "force_std": 0.18494184180037104,
+     "path_m": 1.68,
+     "seconds": 26.1
+    },
+    {
+     "color": "blue",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.010439188341318325,
+     "force_mean": 7.998427280935146,
+     "force_std": 0.20891081943118398,
+     "path_m": 1.75,
+     "seconds": 27.2
+    }
+   ],
+   "sim_seconds": 123.2,
+   "wall_seconds": 25.5
+  },
+  {
+   "trial": 1,
+   "start": [
+    0.778480186435274,
+    -0.2399233430242118,
+    -1.074164984903625
+   ],
+   "depth_scale": 0.9871285445561997,
+   "layout": {
+    "red": {
+     "ink": "water",
+     "shape": "zigzag",
+     "cells": 219
+    },
+    "green": {
+     "ink": "water",
+     "shape": "scribble",
+     "cells": 167
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": 23.059411842110244,
+     "lateral_mm": 0.7948088313996502,
+     "yaw_deg": -0.24016133362392736,
+     "offset_mm": -8.959601286164872,
+     "centre_mm": 5.884633935122701,
+     "angle_deg": 0.012754817621459984
+    },
+    {
+     "color": "green",
+     "distance_mm": 23.16634147494545,
+     "lateral_mm": 1.4315599264782262,
+     "yaw_deg": -0.24491229868430392,
+     "offset_mm": -8.963492135411391,
+     "centre_mm": 5.777123528358827,
+     "angle_deg": 0.009689668465867019
+    },
+    {
+     "color": "blue",
+     "distance_mm": 23.633378328789867,
+     "lateral_mm": 0.4695993642220321,
+     "yaw_deg": 0.04807389796753198,
+     "offset_mm": -8.96587087953723,
+     "centre_mm": 5.251959525828918,
+     "angle_deg": 0.009640768852171314
+    }
+   ],
+   "wipes": [
+    {
+     "color": "red",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": -0.008539893899905626,
+     "force_mean": 7.998072022374412,
+     "force_std": 0.21509799550998662,
+     "path_m": 1.33,
+     "seconds": 23.8
+    },
+    {
+     "color": "green",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": -0.008783522450029259,
+     "force_mean": 7.995357706148216,
+     "force_std": 0.1878014678729088,
+     "path_m": 0.85,
+     "seconds": 19.4
+    }
+   ],
+   "sim_seconds": 107.4,
+   "wall_seconds": 20.5
+  },
+  {
+   "trial": 2,
+   "start": [
+    -0.4338468790712897,
+    -0.9358583364280761,
+    -3.123839194612621
+   ],
+   "depth_scale": 1.0095133026267231,
+   "layout": {
+    "red": {
+     "ink": "water",
+     "shape": "zigzag",
+     "cells": 261
+    },
+    "green": {
+     "ink": "water",
+     "shape": "cross",
+     "cells": 141
+    },
+    "blue": {
+     "ink": "water",
+     "shape": "cross",
+     "cells": 173
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": -10.020015675760163,
+     "lateral_mm": 0.1425007974587506,
+     "yaw_deg": 0.20152411960701552,
+     "offset_mm": 6.910922824440417,
+     "centre_mm": 2.334001348564285,
+     "angle_deg": 0.006481188469763271
+    },
+    {
+     "color": "green",
+     "distance_mm": -9.959032815785584,
+     "lateral_mm": 0.40128161226019776,
+     "yaw_deg": 0.20566606589980044,
+     "offset_mm": 6.926668067568639,
+     "centre_mm": 2.295853108551341,
+     "angle_deg": 0.01875581127948204
+    },
+    {
+     "color": "blue",
+     "distance_mm": -9.844290621358166,
+     "lateral_mm": 0.18378607681304013,
+     "yaw_deg": -0.07357020155773028,
+     "offset_mm": 6.923188663465264,
+     "centre_mm": 1.8801823251422427,
+     "angle_deg": 0.005589269720581001
+    }
+   ],
+   "wipes": [
+    {
+     "color": "red",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.00704726131307298,
+     "force_mean": 7.996276380654067,
+     "force_std": 0.1949417496776139,
+     "path_m": 1.54,
+     "seconds": 25.1
+    },
+    {
+     "color": "green",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.00714087833972222,
+     "force_mean": 7.996830513290251,
+     "force_std": 0.2191649565073177,
+     "path_m": 1.7,
+     "seconds": 26.9
+    },
+    {
+     "color": "blue",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.007156809963676956,
+     "force_mean": 7.997316537885349,
+     "force_std": 0.20251761262488063,
+     "path_m": 1.8,
+     "seconds": 27.7
+    }
+   ],
+   "sim_seconds": 155.5,
+   "wall_seconds": 33.7
+  },
+  {
+   "trial": 3,
+   "start": [
+    -0.5659305290686552,
+    -0.7185993812098013,
+    1.3018602602096303
+   ],
+   "depth_scale": 1.0108867231351024,
+   "layout": {
+    "green": {
+     "ink": "water",
+     "shape": "cross",
+     "cells": 134
+    },
+    "blue": {
+     "ink": "water",
+     "shape": "cross",
+     "cells": 149
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": -11.85106378930767,
+     "lateral_mm": 0.6136750616844597,
+     "yaw_deg": 0.20007347425617716,
+     "offset_mm": 7.852105752581554,
+     "centre_mm": 3.0225842949115567,
+     "angle_deg": 0.017370610067667415
+    },
+    {
+     "color": "green",
+     "distance_mm": -11.931124220767808,
+     "lateral_mm": 0.4699367266036458,
+     "yaw_deg": 0.20546724839036346,
+     "offset_mm": 7.8293928844292475,
+     "centre_mm": 2.999850547656982,
+     "angle_deg": 0.019832404332835788
+    },
+    {
+     "color": "blue",
+     "distance_mm": -11.662794794999654,
+     "lateral_mm": 1.0173576998527922,
+     "yaw_deg": 0.009750472925407195,
+     "offset_mm": 7.85072263245332,
+     "centre_mm": 3.4283762723837383,
+     "angle_deg": 0.009691136945661795
+    }
+   ],
+   "wipes": [
+    {
+     "color": "green",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.008015322342696933,
+     "force_mean": 7.998369959190081,
+     "force_std": 0.21633345391607073,
+     "path_m": 1.65,
+     "seconds": 26.4
+    },
+    {
+     "color": "blue",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.008036116259174324,
+     "force_mean": 7.9983818176141295,
+     "force_std": 0.22009066364913946,
+     "path_m": 1.61,
+     "seconds": 26.1
+    }
+   ],
+   "sim_seconds": 134.7,
+   "wall_seconds": 25.4
+  },
+  {
+   "trial": 4,
+   "start": [
+    -0.2386907261055251,
+    0.24134760971597524,
+    2.1180163265262157
+   ],
+   "depth_scale": 0.9887647702017872,
+   "layout": {},
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": 20.73245483499475,
+     "lateral_mm": 0.6063625907154417,
+     "yaw_deg": 0.19809232965068893,
+     "offset_mm": -7.754080925624892,
+     "centre_mm": 5.618289922728226,
+     "angle_deg": 0.011208136820818395
+    },
+    {
+     "color": "green",
+     "distance_mm": 20.66327787296618,
+     "lateral_mm": 1.3213113002340011,
+     "yaw_deg": -0.2513361604203081,
+     "offset_mm": -7.713152303787632,
+     "centre_mm": 4.922689471345233,
+     "angle_deg": 0.015800107022469805
+    },
+    {
+     "color": "blue",
+     "distance_mm": 21.094066192070436,
+     "lateral_mm": 0.6840882029849129,
+     "yaw_deg": 0.08661941308998211,
+     "offset_mm": -7.741356066660995,
+     "centre_mm": 5.434145542139571,
+     "angle_deg": 0.008779149954947486
+    }
+   ],
+   "wipes": [],
+   "sim_seconds": 75.8,
+   "wall_seconds": 9.6
+  },
+  {
+   "trial": 5,
+   "start": [
+    -0.006390690442576785,
+    0.4336542700031274,
+    -1.0052864648237665
+   ],
+   "depth_scale": 1.0133377608400107,
+   "layout": {
+    "green": {
+     "ink": "oil",
+     "shape": "circle",
+     "cells": 188
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [
+      "normal",
+      "firm"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": -15.3675701379401,
+     "lateral_mm": 0.4194976294684612,
+     "yaw_deg": -0.24825995149035535,
+     "offset_mm": 9.45721776787239,
+     "centre_mm": 3.6594315679999627,
+     "angle_deg": 0.008677458992550917
+    },
+    {
+     "color": "green",
+     "distance_mm": -15.355860785887021,
+     "lateral_mm": 0.9394296268670697,
+     "yaw_deg": 0.21792439116739862,
+     "offset_mm": 9.522722911106177,
+     "centre_mm": 4.0053532956070175,
+     "angle_deg": 0.004467678960572978
+    },
+    {
+     "color": "blue",
+     "distance_mm": -15.011777854740282,
+     "lateral_mm": 1.2470989172887685,
+     "yaw_deg": -0.059999546132025315,
+     "offset_mm": 9.497629312385884,
+     "centre_mm": 3.2926932656554015,
+     "angle_deg": 0.005257914314212956
+    }
+   ],
+   "wipes": [
+    {
+     "color": "green",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.009690239211298274,
+     "force_mean": 7.998116915664197,
+     "force_std": 0.20303466734697306,
+     "path_m": 1.8,
+     "seconds": 27.6
+    },
+    {
+     "color": "green",
+     "strength": "firm",
+     "target_force": 14.0,
+     "contact_offset": 0.009721722478029524,
+     "force_mean": 13.997630735441335,
+     "force_std": 0.19230051835051762,
+     "path_m": 1.79,
+     "seconds": 27.6
+    }
+   ],
+   "sim_seconds": 120.9,
+   "wall_seconds": 23.2
+  },
+  {
+   "trial": 6,
+   "start": [
+    -0.8267683778809616,
+    0.8813960380140204,
+    -1.9330011318408924
+   ],
+   "depth_scale": 1.0074454844294078,
+   "layout": {
+    "red": {
+     "ink": "water",
+     "shape": "scribble",
+     "cells": 195
+    },
+    "green": {
+     "ink": "oil",
+     "shape": "circle",
+     "cells": 174
+    },
+    "blue": {
+     "ink": "water",
+     "shape": "circle",
+     "cells": 124
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [
+      "normal",
+      "firm"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": -6.914244521338042,
+     "lateral_mm": 0.7973963747356762,
+     "yaw_deg": -0.25059489978589844,
+     "offset_mm": 5.539776633323677,
+     "centre_mm": 1.3819595467415613,
+     "angle_deg": 0.00802578494712712
+    },
+    {
+     "color": "green",
+     "distance_mm": -7.069735584772641,
+     "lateral_mm": 0.5470786592447241,
+     "yaw_deg": 0.20727979250126288,
+     "offset_mm": 5.498371399901691,
+     "centre_mm": 1.6179422321929737,
+     "angle_deg": 0.0051876545067172115
+    },
+    {
+     "color": "blue",
+     "distance_mm": -6.873474135123181,
+     "lateral_mm": 0.43634740766057384,
+     "yaw_deg": -0.11395270462218322,
+     "offset_mm": 5.509816724699369,
+     "centre_mm": 1.8547296542515708,
+     "angle_deg": 0.011663684004075896
+    }
+   ],
+   "wipes": [
+    {
+     "color": "red",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.005843549649098615,
+     "force_mean": 7.9981349602746015,
+     "force_std": 0.20536935367580178,
+     "path_m": 1.5,
+     "seconds": 24.8
+    },
+    {
+     "color": "green",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.005831366125691766,
+     "force_mean": 7.997074173772696,
+     "force_std": 0.2291271663842467,
+     "path_m": 1.7,
+     "seconds": 26.9
+    },
+    {
+     "color": "green",
+     "strength": "firm",
+     "target_force": 14.0,
+     "contact_offset": 0.005832373374253605,
+     "force_mean": 13.995882921201881,
+     "force_std": 0.21108199357680188,
+     "path_m": 1.7,
+     "seconds": 26.9
+    },
+    {
+     "color": "blue",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.005713601921584964,
+     "force_mean": 7.997987239419128,
+     "force_std": 0.24042574610248124,
+     "path_m": 1.04,
+     "seconds": 20.9
+    }
+   ],
+   "sim_seconds": 169.2,
+   "wall_seconds": 36.1
+  },
+  {
+   "trial": 7,
+   "start": [
+    0.6328870780260769,
+    -0.03024798310932808,
+    1.9413443971231272
+   ],
+   "depth_scale": 1.0017901844356722,
+   "layout": {
+    "green": {
+     "ink": "oil",
+     "shape": "circle",
+     "cells": 186
+    },
+    "blue": {
+     "ink": "water",
+     "shape": "circle",
+     "cells": 114
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [
+      "normal",
+      "firm"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": 1.1670018910671098,
+     "lateral_mm": 0.3527780275697391,
+     "yaw_deg": -0.05819591780130828,
+     "offset_mm": 1.6173028806673821,
+     "centre_mm": 0.387609482266131,
+     "angle_deg": 0.01109053847958625
+    },
+    {
+     "color": "green",
+     "distance_mm": 1.124437799495892,
+     "lateral_mm": 0.671257404079321,
+     "yaw_deg": -0.2300692073116944,
+     "offset_mm": 1.6137797250627748,
+     "centre_mm": 1.003702675787924,
+     "angle_deg": 0.00785562973728132
+    },
+    {
+     "color": "blue",
+     "distance_mm": 1.0943555726652399,
+     "lateral_mm": 0.6806786824178623,
+     "yaw_deg": -0.011011880796310618,
+     "offset_mm": 1.6185161809542974,
+     "centre_mm": 0.7580718676277027,
+     "angle_deg": 0.017952134351421647
+    }
+   ],
+   "wipes": [
+    {
+     "color": "green",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.00190436752902554,
+     "force_mean": 7.996856891035052,
+     "force_std": 0.2184982289095095,
+     "path_m": 1.71,
+     "seconds": 27.1
+    },
+    {
+     "color": "green",
+     "strength": "firm",
+     "target_force": 14.0,
+     "contact_offset": 0.0019035941142123605,
+     "force_mean": 13.995895328376179,
+     "force_std": 0.20165170611038966,
+     "path_m": 1.67,
+     "seconds": 26.8
+    },
+    {
+     "color": "blue",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.0017879441590845648,
+     "force_mean": 7.9983192924758875,
+     "force_std": 0.23742830252558167,
+     "path_m": 1.0,
+     "seconds": 20.7
+    }
+   ],
+   "sim_seconds": 148.3,
+   "wall_seconds": 29.1
+  },
+  {
+   "trial": 8,
+   "start": [
+    -0.30225040028617545,
+    -0.5418935517635497,
+    -2.8491852983463266
+   ],
+   "depth_scale": 0.9955218204673293,
+   "layout": {
+    "green": {
+     "ink": "oil",
+     "shape": "circle",
+     "cells": 178
+    },
+    "blue": {
+     "ink": "water",
+     "shape": "scribble",
+     "cells": 114
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [
+      "normal",
+      "firm"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": 10.391960398794087,
+     "lateral_mm": 0.7147833494376363,
+     "yaw_deg": -0.24667462701185716,
+     "offset_mm": -2.8134808476931936,
+     "centre_mm": 2.720478393348218,
+     "angle_deg": 0.019598987547197303
+    },
+    {
+     "color": "green",
+     "distance_mm": 10.402499242827101,
+     "lateral_mm": 1.1652368220092604,
+     "yaw_deg": -0.24983990629658612,
+     "offset_mm": -2.8146962209828357,
+     "centre_mm": 2.688923247612943,
+     "angle_deg": 0.006885437905127259
+    },
+    {
+     "color": "blue",
+     "distance_mm": 10.476622405956038,
+     "lateral_mm": 0.47978979465113397,
+     "yaw_deg": 0.002508666322635741,
+     "offset_mm": -2.8171964420845828,
+     "centre_mm": 3.8925473288286243,
+     "angle_deg": 0.010736098685819945
+    }
+   ],
+   "wipes": [
+    {
+     "color": "green",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": -0.0026367932689295623,
+     "force_mean": 7.999012833753693,
+     "force_std": 0.23743079235820805,
+     "path_m": 1.65,
+     "seconds": 26.8
+    },
+    {
+     "color": "green",
+     "strength": "firm",
+     "target_force": 14.0,
+     "contact_offset": -0.0026030818937886565,
+     "force_mean": 13.999056942720765,
+     "force_std": 0.24074883434157854,
+     "path_m": 1.65,
+     "seconds": 26.8
+    },
+    {
+     "color": "blue",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": -0.0025419487045025497,
+     "force_mean": 8.000413422819946,
+     "force_std": 0.25634043648676247,
+     "path_m": 0.99,
+     "seconds": 20.8
+    }
+   ],
+   "sim_seconds": 146.7,
+   "wall_seconds": 28.9
+  },
+  {
+   "trial": 9,
+   "start": [
+    -0.13934123959547384,
+    0.8751172354484074,
+    -1.2644202254052976
+   ],
+   "depth_scale": 1.0029991392873885,
+   "layout": {
+    "green": {
+     "ink": "water",
+     "shape": "cross",
+     "cells": 142
+    },
+    "blue": {
+     "ink": "water",
+     "shape": "scribble",
+     "cells": 160
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": -0.6081770844408307,
+     "lateral_mm": 0.719261328270072,
+     "yaw_deg": -0.00490524862056913,
+     "offset_mm": 2.4453134102930174,
+     "centre_mm": 0.7146648121574237,
+     "angle_deg": 0.008337599802855016
+    },
+    {
+     "color": "green",
+     "distance_mm": -0.6656950577494936,
+     "lateral_mm": 0.4965009221434319,
+     "yaw_deg": 0.107731329788959,
+     "offset_mm": 2.4612335218501826,
+     "centre_mm": 0.7768051667783328,
+     "angle_deg": 0.018603294221966757
+    },
+    {
+     "color": "blue",
+     "distance_mm": -0.585573495341607,
+     "lateral_mm": 0.43710779445361325,
+     "yaw_deg": 0.06176713336044431,
+     "offset_mm": 2.439194492493012,
+     "centre_mm": 0.2604502891890009,
+     "angle_deg": 0.007899246478759187
+    }
+   ],
+   "wipes": [
+    {
+     "color": "green",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.002725530421351044,
+     "force_mean": 7.998750934263035,
+     "force_std": 0.21633336902523403,
+     "path_m": 1.2,
+     "seconds": 22.4
+    },
+    {
+     "color": "blue",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.0026279873629509337,
+     "force_mean": 7.996402480463354,
+     "force_std": 0.18218891638891696,
+     "path_m": 1.36,
+     "seconds": 23.7
+    }
+   ],
+   "sim_seconds": 110.8,
+   "wall_seconds": 21.5
+  },
+  {
+   "trial": 10,
+   "start": [
+    -0.352273363063085,
+    -0.18388795199648622,
+    -1.4893868793129572
+   ],
+   "depth_scale": 0.9884437243738776,
+   "layout": {
+    "green": {
+     "ink": "water",
+     "shape": "scribble",
+     "cells": 213
+    },
+    "blue": {
+     "ink": "oil",
+     "shape": "zigzag",
+     "cells": 213
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [
+      "normal",
+      "firm"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": 21.25980178189135,
+     "lateral_mm": 0.7396098637478503,
+     "yaw_deg": -0.2334163551447805,
+     "offset_mm": -7.963903004790755,
+     "centre_mm": 5.275771664472348,
+     "angle_deg": 0.005389007015902973
+    },
+    {
+     "color": "green",
+     "distance_mm": 21.138908730140905,
+     "lateral_mm": 1.3610929614284224,
+     "yaw_deg": -0.25543951641843576,
+     "offset_mm": -7.955100838355662,
+     "centre_mm": 5.3123028470724165,
+     "angle_deg": 0.004616834260154765
+    },
+    {
+     "color": "blue",
+     "distance_mm": 21.472098865590205,
+     "lateral_mm": 0.7130207091849099,
+     "yaw_deg": 0.09322590961582254,
+     "offset_mm": -7.978562158363926,
+     "centre_mm": 5.371965941218291,
+     "angle_deg": 0.004221085919648613
+    }
+   ],
+   "wipes": [
+    {
+     "color": "green",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": -0.0076836289964971,
+     "force_mean": 7.998391569466363,
+     "force_std": 0.222403276776239,
+     "path_m": 1.73,
+     "seconds": 27.6
+    },
+    {
+     "color": "blue",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": -0.0078113515392316465,
+     "force_mean": 7.995069529370016,
+     "force_std": 0.2017712142349854,
+     "path_m": 1.29,
+     "seconds": 23.5
+    },
+    {
+     "color": "blue",
+     "strength": "firm",
+     "target_force": 14.0,
+     "contact_offset": -0.007810638517590689,
+     "force_mean": 13.993587278295847,
+     "force_std": 0.16648242030172952,
+     "path_m": 1.29,
+     "seconds": 23.5
+    }
+   ],
+   "sim_seconds": 142.0,
+   "wall_seconds": 31.0
+  },
+  {
+   "trial": 11,
+   "start": [
+    0.33422022267287965,
+    -0.675957313918711,
+    -1.0161080738173673
+   ],
+   "depth_scale": 0.9926462165328543,
+   "layout": {
+    "red": {
+     "ink": "water",
+     "shape": "scribble",
+     "cells": 147
+    },
+    "green": {
+     "ink": "water",
+     "shape": "circle",
+     "cells": 120
+    },
+    "blue": {
+     "ink": "water",
+     "shape": "circle",
+     "cells": 147
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": 14.763654389078118,
+     "lateral_mm": 0.9757671503332191,
+     "yaw_deg": -0.2485716245676042,
+     "offset_mm": -4.811496432158424,
+     "centre_mm": 3.6548959645419066,
+     "angle_deg": 0.013817882802953804
+    },
+    {
+     "color": "green",
+     "distance_mm": 14.722404532342747,
+     "lateral_mm": 1.08898896893642,
+     "yaw_deg": -0.2455407279999443,
+     "offset_mm": -4.908522146809908,
+     "centre_mm": 4.07663979147164,
+     "angle_deg": 0.016082054462470106
+    },
+    {
+     "color": "blue",
+     "distance_mm": 14.87859659257429,
+     "lateral_mm": 0.4351589275665912,
+     "yaw_deg": 0.053327454076968345,
+     "offset_mm": -4.931373538481916,
+     "centre_mm": 4.1890310459710856,
+     "angle_deg": 0.00770483982032072
+    }
+   ],
+   "wipes": [
+    {
+     "color": "red",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": -0.004690656075539467,
+     "force_mean": 7.993503889796429,
+     "force_std": 0.19550811573676424,
+     "path_m": 0.8,
+     "seconds": 18.8
+    },
+    {
+     "color": "green",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": -0.004566671242146151,
+     "force_mean": 7.99916332403825,
+     "force_std": 0.24254356242739838,
+     "path_m": 1.01,
+     "seconds": 21.0
+    },
+    {
+     "color": "blue",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": -0.004696574950444203,
+     "force_mean": 7.996212860640914,
+     "force_std": 0.2133263356143703,
+     "path_m": 1.12,
+     "seconds": 22.0
+    }
+   ],
+   "sim_seconds": 127.6,
+   "wall_seconds": 26.7
+  },
+  {
+   "trial": 12,
+   "start": [
+    -0.6741227099258564,
+    -0.04085247710447004,
+    -0.6035416653984549
+   ],
+   "depth_scale": 0.9933410674156697,
+   "layout": {
+    "red": {
+     "ink": "water",
+     "shape": "scribble",
+     "cells": 147
+    },
+    "green": {
+     "ink": "oil",
+     "shape": "zigzag",
+     "cells": 290
+    },
+    "blue": {
+     "ink": "water",
+     "shape": "scribble",
+     "cells": 172
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [
+      "normal",
+      "firm"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": 13.745429363935413,
+     "lateral_mm": 0.2506099003395983,
+     "yaw_deg": -0.08723917347855344,
+     "offset_mm": -4.340586560908158,
+     "centre_mm": 3.095173760966613,
+     "angle_deg": 0.010665653491123311
+    },
+    {
+     "color": "green",
+     "distance_mm": 13.709537052823627,
+     "lateral_mm": 1.1504277481663066,
+     "yaw_deg": -0.24811805306444132,
+     "offset_mm": -4.328818332281628,
+     "centre_mm": 3.6382142348808144,
+     "angle_deg": 0.011002243907077257
+    },
+    {
+     "color": "blue",
+     "distance_mm": 13.824566540088568,
+     "lateral_mm": 0.47557615077785564,
+     "yaw_deg": 0.07116330952978954,
+     "offset_mm": -4.380710205478878,
+     "centre_mm": 3.0778835352074565,
+     "angle_deg": 0.007596219224443376
+    }
+   ],
+   "wipes": [
+    {
+     "color": "red",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": -0.004101911480646808,
+     "force_mean": 7.998809054014833,
+     "force_std": 0.2336717597984296,
+     "path_m": 0.99,
+     "seconds": 20.9
+    },
+    {
+     "color": "green",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": -0.004197626711929319,
+     "force_mean": 7.996325317737284,
+     "force_std": 0.19003033748296416,
+     "path_m": 1.62,
+     "seconds": 26.1
+    },
+    {
+     "color": "green",
+     "strength": "firm",
+     "target_force": 14.0,
+     "contact_offset": -0.00407830914382332,
+     "force_mean": 13.995095357804525,
+     "force_std": 0.18657899166263672,
+     "path_m": 1.61,
+     "seconds": 26.0
+    },
+    {
+     "color": "blue",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": -0.004092813722520593,
+     "force_mean": 7.9988858933369285,
+     "force_std": 0.22357901871651176,
+     "path_m": 1.16,
+     "seconds": 22.3
+    }
+   ],
+   "sim_seconds": 158.7,
+   "wall_seconds": 36.9
+  },
+  {
+   "trial": 13,
+   "start": [
+    0.6562222005618936,
+    0.973493419740034,
+    1.5769071098840115
+   ],
+   "depth_scale": 1.0083335220527312,
+   "layout": {
+    "red": {
+     "ink": "oil",
+     "shape": "cross",
+     "cells": 152
+    },
+    "green": {
+     "ink": "water",
+     "shape": "scribble",
+     "cells": 175
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [
+      "normal",
+      "firm"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": -8.316380907306131,
+     "lateral_mm": 0.7976555748965081,
+     "yaw_deg": -0.23312802460071572,
+     "offset_mm": 6.113910624317334,
+     "centre_mm": 2.1618040387653794,
+     "angle_deg": 0.00965188453634695
+    },
+    {
+     "color": "green",
+     "distance_mm": -8.324156473359935,
+     "lateral_mm": 0.48553551380320276,
+     "yaw_deg": 0.20171030703416354,
+     "offset_mm": 6.054588364970094,
+     "centre_mm": 1.81420360079773,
+     "angle_deg": 0.00773335821686663
+    },
+    {
+     "color": "blue",
+     "distance_mm": -8.243854073363256,
+     "lateral_mm": 0.7839732425656777,
+     "yaw_deg": -0.033095788588300874,
+     "offset_mm": 6.073433208882228,
+     "centre_mm": 2.247266105448153,
+     "angle_deg": 0.010130803341983874
+    }
+   ],
+   "wipes": [
+    {
+     "color": "red",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.006335743334301763,
+     "force_mean": 7.996233256436299,
+     "force_std": 0.20931609398221132,
+     "path_m": 1.27,
+     "seconds": 22.8
+    },
+    {
+     "color": "red",
+     "strength": "firm",
+     "target_force": 14.0,
+     "contact_offset": 0.006250861936376989,
+     "force_mean": 13.99525138885032,
+     "force_std": 0.15720369562082426,
+     "path_m": 1.24,
+     "seconds": 22.6
+    },
+    {
+     "color": "green",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.006350518374757625,
+     "force_mean": 7.997754871312317,
+     "force_std": 0.20180598207256553,
+     "path_m": 1.36,
+     "seconds": 23.6
+    }
+   ],
+   "sim_seconds": 145.0,
+   "wall_seconds": 31.2
+  },
+  {
+   "trial": 14,
+   "start": [
+    -0.599894616941844,
+    -0.4570034578438822,
+    -0.3601389166138138
+   ],
+   "depth_scale": 1.003309578428314,
+   "layout": {
+    "red": {
+     "ink": "water",
+     "shape": "cross",
+     "cells": 156
+    },
+    "green": {
+     "ink": "water",
+     "shape": "circle",
+     "cells": 156
+    },
+    "blue": {
+     "ink": "water",
+     "shape": "scribble",
+     "cells": 173
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": -1.1245085524645981,
+     "lateral_mm": 0.308177419879175,
+     "yaw_deg": -0.06314853845074608,
+     "offset_mm": 2.744911176066922,
+     "centre_mm": 0.5661324319839683,
+     "angle_deg": 0.006226739487507027
+    },
+    {
+     "color": "green",
+     "distance_mm": -1.083477992746773,
+     "lateral_mm": 0.6061085167198544,
+     "yaw_deg": -0.023442756945263106,
+     "offset_mm": 2.6355593600437897,
+     "centre_mm": 0.7485428762642593,
+     "angle_deg": 0.011161961445140613
+    },
+    {
+     "color": "blue",
+     "distance_mm": -1.074205624514657,
+     "lateral_mm": 0.507995225252152,
+     "yaw_deg": -0.025980268470687476,
+     "offset_mm": 2.660041715291884,
+     "centre_mm": 0.5885089808906515,
+     "angle_deg": 0.0049708308182520545
+    }
+   ],
+   "wipes": [
+    {
+     "color": "red",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.0027892803011643234,
+     "force_mean": 7.995954115140209,
+     "force_std": 0.21930510181095822,
+     "path_m": 1.14,
+     "seconds": 21.9
+    },
+    {
+     "color": "green",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.002786847134318854,
+     "force_mean": 7.99597273448474,
+     "force_std": 0.21521661573314993,
+     "path_m": 1.17,
+     "seconds": 22.1
+    },
+    {
+     "color": "blue",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.0029455863040157865,
+     "force_mean": 7.997537358321041,
+     "force_std": 0.1931449924867509,
+     "path_m": 1.56,
+     "seconds": 25.4
+    }
+   ],
+   "sim_seconds": 132.8,
+   "wall_seconds": 28.9
+  },
+  {
+   "trial": 15,
+   "start": [
+    -0.4866790340707703,
+    -0.7437250663258719,
+    2.780388502531432
+   ],
+   "depth_scale": 1.006575050226527,
+   "layout": {
+    "red": {
+     "ink": "water",
+     "shape": "cross",
+     "cells": 117
+    },
+    "blue": {
+     "ink": "water",
+     "shape": "circle",
+     "cells": 133
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": -5.774892920438979,
+     "lateral_mm": 0.5060727473220736,
+     "yaw_deg": 0.11005328617578534,
+     "offset_mm": 4.915599999333123,
+     "centre_mm": 0.8185916681803865,
+     "angle_deg": 0.008062957681245316
+    },
+    {
+     "color": "green",
+     "distance_mm": -5.766245552499383,
+     "lateral_mm": 0.603894296965322,
+     "yaw_deg": 0.2055435726193829,
+     "offset_mm": 4.955342737830319,
+     "centre_mm": 1.2269854735148715,
+     "angle_deg": 0.008177835301726201
+    },
+    {
+     "color": "blue",
+     "distance_mm": -5.733311642538763,
+     "lateral_mm": 0.47488286361928134,
+     "yaw_deg": -0.04816007706708957,
+     "offset_mm": 4.915225721999145,
+     "centre_mm": 0.7656535039818084,
+     "angle_deg": 0.013320380169324774
+    }
+   ],
+   "wipes": [
+    {
+     "color": "red",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.005042530021636251,
+     "force_mean": 7.996278594001246,
+     "force_std": 0.23321267275266788,
+     "path_m": 1.0,
+     "seconds": 20.6
+    },
+    {
+     "color": "blue",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.005050958337409024,
+     "force_mean": 7.996252981645216,
+     "force_std": 0.21559734030492744,
+     "path_m": 1.12,
+     "seconds": 21.6
+    }
+   ],
+   "sim_seconds": 117.5,
+   "wall_seconds": 22.6
+  },
+  {
+   "trial": 16,
+   "start": [
+    0.7646311728854751,
+    0.7804350687583541,
+    0.21874506437840147
+   ],
+   "depth_scale": 1.0071750607442547,
+   "layout": {
+    "red": {
+     "ink": "water",
+     "shape": "zigzag",
+     "cells": 271
+    },
+    "green": {
+     "ink": "water",
+     "shape": "cross",
+     "cells": 172
+    },
+    "blue": {
+     "ink": "oil",
+     "shape": "cross",
+     "cells": 142
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [
+      "normal",
+      "firm"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": -6.697827625545272,
+     "lateral_mm": 0.7492826523344103,
+     "yaw_deg": -0.13491933286726593,
+     "offset_mm": 5.318794369809429,
+     "centre_mm": 1.3500841663000922,
+     "angle_deg": 0.007330381801924221
+    },
+    {
+     "color": "green",
+     "distance_mm": -6.637638578588567,
+     "lateral_mm": 0.5503562815624004,
+     "yaw_deg": 0.2028208888206619,
+     "offset_mm": 5.343338120346572,
+     "centre_mm": 1.4041927717484572,
+     "angle_deg": 0.0035944827700249145
+    },
+    {
+     "color": "blue",
+     "distance_mm": -6.545654611010088,
+     "lateral_mm": 0.35456644269710047,
+     "yaw_deg": -0.04203632189702577,
+     "offset_mm": 5.315556368779811,
+     "centre_mm": 0.47088097424124303,
+     "angle_deg": 0.007285621974975902
+    }
+   ],
+   "wipes": [
+    {
+     "color": "red",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.005612408017954687,
+     "force_mean": 7.997819853026083,
+     "force_std": 0.20028077057555377,
+     "path_m": 1.61,
+     "seconds": 25.7
+    },
+    {
+     "color": "green",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.00551006988447289,
+     "force_mean": 7.99899452753281,
+     "force_std": 0.2274177789808394,
+     "path_m": 1.57,
+     "seconds": 25.9
+    },
+    {
+     "color": "blue",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.005708069193462407,
+     "force_mean": 7.999199453729355,
+     "force_std": 0.23768661427912394,
+     "path_m": 1.2,
+     "seconds": 22.3
+    },
+    {
+     "color": "blue",
+     "strength": "firm",
+     "target_force": 14.0,
+     "contact_offset": 0.0056145384553311995,
+     "force_mean": 13.999915326467852,
+     "force_std": 0.2034467104703766,
+     "path_m": 1.2,
+     "seconds": 22.3
+    }
+   ],
+   "sim_seconds": 159.1,
+   "wall_seconds": 37.0
+  },
+  {
+   "trial": 17,
+   "start": [
+    -0.39543185007873216,
+    0.7841908514959595,
+    1.9177211013425461
+   ],
+   "depth_scale": 0.9947948290698969,
+   "layout": {
+    "red": {
+     "ink": "oil",
+     "shape": "cross",
+     "cells": 106
+    },
+    "green": {
+     "ink": "water",
+     "shape": "zigzag",
+     "cells": 258
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [
+      "normal",
+      "firm"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": 11.480759677958696,
+     "lateral_mm": 0.44022621159177855,
+     "yaw_deg": 0.19763883182713793,
+     "offset_mm": -3.3528994726179424,
+     "centre_mm": 3.1726227523541044,
+     "angle_deg": 0.014124462559556293
+    },
+    {
+     "color": "green",
+     "distance_mm": 11.437604673333436,
+     "lateral_mm": 1.1430611868942961,
+     "yaw_deg": -0.25258561059275564,
+     "offset_mm": -3.409437122638727,
+     "centre_mm": 3.1579290920265706,
+     "angle_deg": 0.011278290360013876
+    },
+    {
+     "color": "blue",
+     "distance_mm": 11.599116702270873,
+     "lateral_mm": 0.5664119023651226,
+     "yaw_deg": 0.07610922544968071,
+     "offset_mm": -3.3645700985732248,
+     "centre_mm": 3.5729559962374617,
+     "angle_deg": 0.008185062497629616
+    }
+   ],
+   "wipes": [
+    {
+     "color": "red",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": -0.0032059447145480653,
+     "force_mean": 7.994737403922846,
+     "force_std": 0.24095062569754358,
+     "path_m": 0.96,
+     "seconds": 20.6
+    },
+    {
+     "color": "red",
+     "strength": "firm",
+     "target_force": 14.0,
+     "contact_offset": -0.0032062174064174265,
+     "force_mean": 13.992678187511556,
+     "force_std": 0.25805864819509483,
+     "path_m": 0.96,
+     "seconds": 20.6
+    },
+    {
+     "color": "green",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": -0.003147207425787382,
+     "force_mean": 7.996901021146766,
+     "force_std": 0.1951853211801971,
+     "path_m": 1.47,
+     "seconds": 24.8
+    }
+   ],
+   "sim_seconds": 143.0,
+   "wall_seconds": 30.2
+  },
+  {
+   "trial": 18,
+   "start": [
+    -0.7728087875853209,
+    -0.9373447848390406,
+    1.6571410627526708
+   ],
+   "depth_scale": 1.0092830709008966,
+   "layout": {
+    "red": {
+     "ink": "water",
+     "shape": "scribble",
+     "cells": 129
+    },
+    "green": {
+     "ink": "water",
+     "shape": "cross",
+     "cells": 126
+    },
+    "blue": {
+     "ink": "water",
+     "shape": "zigzag",
+     "cells": 252
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": -9.564948904709048,
+     "lateral_mm": 0.47021164532854265,
+     "yaw_deg": 0.2134199460142563,
+     "offset_mm": 6.6934331958589235,
+     "centre_mm": 1.991304343216991,
+     "angle_deg": 0.008342310906047656
+    },
+    {
+     "color": "green",
+     "distance_mm": -9.63590039441431,
+     "lateral_mm": 0.46020363832434635,
+     "yaw_deg": 0.20650601973519697,
+     "offset_mm": 6.785424530619318,
+     "centre_mm": 2.122939088414331,
+     "angle_deg": 0.00461426846655574
+    },
+    {
+     "color": "blue",
+     "distance_mm": -9.560520072131151,
+     "lateral_mm": 0.09800160016942705,
+     "yaw_deg": -0.09085883224147327,
+     "offset_mm": 6.749839483954943,
+     "centre_mm": 1.867598995662669,
+     "angle_deg": 0.011038077641720836
+    }
+   ],
+   "wipes": [
+    {
+     "color": "red",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.006937605329197499,
+     "force_mean": 7.997252637479128,
+     "force_std": 0.21095628424865576,
+     "path_m": 1.27,
+     "seconds": 22.8
+    },
+    {
+     "color": "green",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.006960232569877175,
+     "force_mean": 7.997009994063967,
+     "force_std": 0.21948127751580748,
+     "path_m": 1.12,
+     "seconds": 21.6
+    },
+    {
+     "color": "blue",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": 0.006920238666433869,
+     "force_mean": 7.996534313778879,
+     "force_std": 0.18382497189432323,
+     "path_m": 1.5,
+     "seconds": 24.7
+    }
+   ],
+   "sim_seconds": 150.0,
+   "wall_seconds": 33.8
+  },
+  {
+   "trial": 19,
+   "start": [
+    0.9920924512512772,
+    -0.5493646200670532,
+    2.104344104195918
+   ],
+   "depth_scale": 0.9875617627823257,
+   "layout": {
+    "red": {
+     "ink": "water",
+     "shape": "scribble",
+     "cells": 120
+    },
+    "green": {
+     "ink": "oil",
+     "shape": "cross",
+     "cells": 105
+    },
+    "blue": {
+     "ink": "water",
+     "shape": "cross",
+     "cells": 105
+    }
+   },
+   "remaining": {
+    "red": 0.0,
+    "green": 0.0,
+    "blue": 0.0
+   },
+   "success": true,
+   "errors": [],
+   "boards": {
+    "red": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "green": {
+     "wipes": [
+      "normal",
+      "firm"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    },
+    "blue": {
+     "wipes": [
+      "normal"
+     ],
+     "clean": true,
+     "remaining": 0.0
+    }
+   },
+   "approaches": [
+    {
+     "color": "red",
+     "distance_mm": 22.353127071328082,
+     "lateral_mm": 1.0232385558812063,
+     "yaw_deg": -0.24965469273588145,
+     "offset_mm": -8.642288465201467,
+     "centre_mm": 5.767597762406027,
+     "angle_deg": 0.007086947272853125
+    },
+    {
+     "color": "green",
+     "distance_mm": 22.522788442263185,
+     "lateral_mm": 1.4303799009789018,
+     "yaw_deg": -0.23832854834183717,
+     "offset_mm": -8.666618276413109,
+     "centre_mm": 5.667188186463576,
+     "angle_deg": 0.014809372443100453
+    },
+    {
+     "color": "blue",
+     "distance_mm": 22.937942662833997,
+     "lateral_mm": 0.7104532573079866,
+     "yaw_deg": 0.1151325682974473,
+     "offset_mm": -8.626451132873218,
+     "centre_mm": 5.12675247164132,
+     "angle_deg": 0.001887469359613057
+    }
+   ],
+   "wipes": [
+    {
+     "color": "red",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": -0.008294555153788245,
+     "force_mean": 7.99549203565823,
+     "force_std": 0.20620729380631198,
+     "path_m": 0.78,
+     "seconds": 18.8
+    },
+    {
+     "color": "green",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": -0.008396607887686645,
+     "force_mean": 7.9957215746353585,
+     "force_std": 0.2364010589143059,
+     "path_m": 1.04,
+     "seconds": 21.4
+    },
+    {
+     "color": "green",
+     "strength": "firm",
+     "target_force": 14.0,
+     "contact_offset": -0.008390677850680494,
+     "force_mean": 13.992912344340352,
+     "force_std": 0.23573484693988092,
+     "path_m": 1.04,
+     "seconds": 21.4
+    },
+    {
+     "color": "blue",
+     "strength": "normal",
+     "target_force": 8.0,
+     "contact_offset": -0.008367610814531705,
+     "force_mean": 7.996252809518395,
+     "force_std": 0.21689339279579856,
+     "path_m": 1.04,
+     "seconds": 21.4
+    }
+   ],
+   "sim_seconds": 160.8,
+   "wall_seconds": 33.4
+  }
+ ]
+}

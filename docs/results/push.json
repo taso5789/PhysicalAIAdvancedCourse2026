@@ -1,0 +1,95 @@
+{
+ "rows": [
+  {
+   "target_force": 4.0,
+   "true_mean": 3.9947948741406076,
+   "true_std": 0.5922815435599215,
+   "true_min": 0.0,
+   "true_max": 11.263094208710491,
+   "contact_ratio": 0.9928183229813664,
+   "ok": true,
+   "remaining": 0.3407989129824049,
+   "base_shift_mm": 0.351907693553057,
+   "base_yaw_deg": 0.1490164235059048,
+   "saturated": false
+  },
+  {
+   "target_force": 8.0,
+   "true_mean": 7.9963094910301455,
+   "true_std": 0.5335674521103172,
+   "true_min": 0.0,
+   "true_max": 14.278021723151058,
+   "contact_ratio": 0.9987383540372671,
+   "ok": true,
+   "remaining": 0.0,
+   "base_shift_mm": 0.6817688052599526,
+   "base_yaw_deg": 0.24601065797570987,
+   "saturated": false
+  },
+  {
+   "target_force": 14.0,
+   "true_mean": 13.996669934873914,
+   "true_std": 0.4689396047302015,
+   "true_min": 0.0,
+   "true_max": 23.243017254448247,
+   "contact_ratio": 0.999611801242236,
+   "ok": true,
+   "remaining": 0.0,
+   "base_shift_mm": 1.171979085229927,
+   "base_yaw_deg": 0.3936657905229375,
+   "saturated": false
+  },
+  {
+   "target_force": 20.0,
+   "true_mean": 19.994912271990607,
+   "true_std": 0.3914289134287398,
+   "true_min": 0.0,
+   "true_max": 30.555409107686398,
+   "contact_ratio": 0.999902950310559,
+   "ok": true,
+   "remaining": 0.0,
+   "base_shift_mm": 1.664930726918412,
+   "base_yaw_deg": 0.5454626266984589,
+   "saturated": false
+  },
+  {
+   "target_force": 26.0,
+   "true_mean": 25.99149813808101,
+   "true_std": 0.23691374975484222,
+   "true_min": 22.013784612117465,
+   "true_max": 29.101690876203502,
+   "contact_ratio": 1.0,
+   "ok": true,
+   "remaining": 0.0,
+   "base_shift_mm": 9.767996675179036,
+   "base_yaw_deg": 2.743739429893189,
+   "saturated": false
+  },
+  {
+   "target_force": 32.0,
+   "true_mean": 13.91719522176173,
+   "true_std": 17.561601818650924,
+   "true_min": 0.0,
+   "true_max": 54.51863458865624,
+   "contact_ratio": 0.4000388198757764,
+   "ok": true,
+   "remaining": 1.0,
+   "base_shift_mm": 208.1016669027301,
+   "base_yaw_deg": 52.73867769446913,
+   "saturated": false
+  },
+  {
+   "target_force": 40.0,
+   "true_mean": 20.19558968644483,
+   "true_std": 21.67905887312343,
+   "true_min": 0.0,
+   "true_max": 66.6207326359607,
+   "contact_ratio": 0.4722437888198758,
+   "ok": true,
+   "remaining": 0.9990650709313404,
+   "base_shift_mm": 198.26188100230493,
+   "base_yaw_deg": 48.40236860267601,
+   "saturated": false
+  }
+ ]
+}
