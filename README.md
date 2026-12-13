@@ -23,7 +23,7 @@
 提出デモでは、ラベル付きの日本語例文から学習した分類器が、文字 n-gram の類似度で「拭く」「見るだけ」「対象外」と力の指定を読み取ります。対象色は指示から抽出し、再確認や拭き直しにはカメラで測った残量を使います。
 Claude 連携モードでは、Claude にカメラ画像と測定値を返し、道具を1つずつ選ばせる構成です。
 
-レポート：[docs/report2.html](docs/report2.html)
+レポート：[docs/report2.html](docs/report2.html)　動画：https://www.youtube.com/watch?v=5nYWLAxOCPc
 
 ## しくみ
 
